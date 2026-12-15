@@ -1,0 +1,9 @@
+corpus,suffix,NOUN,ADJ,ADV,ADP,VERB,PROPN,NUM,PART
+news,giri,62,0,0,0,0,0,,
+news,pana,95,36,19,1,1,0,,
+news,ta,489,591,16,0,15,0,,
+news,tva,33,1,0,0,0,5,,
+non-news,giri,10,0,0,,0,,0,0
+non-news,pana,38,18,12,,0,,0,0
+non-news,ta,94,27,5,,1,,19,1
+non-news,tva,5,1,0,,0,,0,0

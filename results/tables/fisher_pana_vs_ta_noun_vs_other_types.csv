@@ -1,0 +1,3 @@
+corpus,pana_noun,pana_other,ta_noun,ta_other,odds_ratio_pana_vs_ta_noun_vs_other,ci_low,ci_high,p_value,direction
+news,50,38,86,41,0.6287041269378038,0.3442138837648891,1.14549246634209,0.1149079018420243,Pana vs. Ta: odds(NOUN/Other)
+nonnews,30,15,24,13,1.0822741884394504,0.3904931206406915,2.9818184325313277,1.0000000000000002,Pana vs. Ta: odds(NOUN/Other)

@@ -1,0 +1,5 @@
+corpus,suffix,ta_or_pana_noun_types,ta_or_pana_other_types
+news,pana,50,38
+news,ta,86,41
+nonnews,pana,30,15
+nonnews,ta,24,13

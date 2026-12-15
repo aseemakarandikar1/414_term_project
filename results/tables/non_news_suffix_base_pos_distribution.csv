@@ -1,0 +1,13 @@
+suffix,base_pos,n_types,total_tokens,type_share,token_share
+giri,NOUN,3,10,100,100
+pana,NOUN,30,38,66.7,55.9
+pana,ADJ,8,18,17.8,26.5
+pana,ADV,7,12,15.6,17.6
+ta,NOUN,24,94,64.9,63.9
+ta,ADJ,8,27,21.6,18.4
+ta,NUM,1,19,2.7,12.9
+ta,ADV,2,5,5.4,3.4
+ta,PART,1,1,2.7,0.7
+ta,VERB,1,1,2.7,0.7
+tva,NOUN,3,5,75,83.3
+tva,ADJ,1,1,25,16.7

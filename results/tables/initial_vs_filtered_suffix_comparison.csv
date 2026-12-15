@@ -1,0 +1,9 @@
+suffix,initial_tokens,initial_types,corpus,filtered_types,filtered_tokens,tokens_removed,types_removed,token_retention_pct,type_retention_pct
+giri,99,25,news,7,62,37,18,62.6,28
+pana,439,186,news,83,146,293,103,33.3,44.6
+ta,4268,659,news,121,1105,3163,538,25.9,18.4
+tva,891,87,news,18,39,852,69,4.4,20.7
+giri,15,7,nonnews,3,10,5,4,66.7,42.9
+pana,148,102,nonnews,44,67,81,58,45.3,43.1
+ta,540,181,nonnews,36,128,412,145,23.7,19.9
+tva,108,20,nonnews,4,6,102,16,5.6,20
